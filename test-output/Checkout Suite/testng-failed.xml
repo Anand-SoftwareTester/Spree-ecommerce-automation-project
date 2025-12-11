@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Checkout Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Checkout Test(failed)">
+    <parameter name="expiryDate" value="12/29"/>
+    <parameter name="password" value="qwerty123"/>
+    <parameter name="cvv" value="344"/>
+    <parameter name="cardNumber" value="4242 4242 4242 4242"/>
+    <parameter name="username" value="qwerty34397@gmail.com"/>
+    <classes>
+      <class name="test.Checkouttest">
+        <methods>
+          <include name="setup"/>
+          <include name="checkoutttt" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- test.Checkouttest -->
+    </classes>
+  </test> <!-- Checkout Test(failed) -->
+</suite> <!-- Failed suite [Checkout Suite] -->

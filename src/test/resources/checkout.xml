@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Checkout Suite">
+
+    <test name="Checkout Test">
+     <parameter name="username" value="qwerty34397@gmail.com"></parameter>
+    <parameter name="password" value="qwerty123"></parameter>
+        <parameter name="cardNumber" value="4242 4242 4242 4242"/>
+        <parameter name="expiryDate" value="12/29"/>
+        <parameter name="cvv" value="344"/>
+
+        <classes>
+            <class name="test.Checkouttest"/>
+        </classes>
+    </test>
+
+</suite>
